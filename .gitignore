@@ -1,0 +1,37 @@
+# Credentials & secrets
+.credentials.json
+server.json
+mcp-needs-auth-cache.json
+
+# Local overrides
+settings.local.json
+
+# Channels (contains .env with tokens)
+channels/
+
+# Session & runtime data
+history.jsonl
+stats-cache.json
+sessions/
+session-env/
+shell-snapshots/
+
+# Cache & generated
+cache/
+paste-cache/
+file-history/
+debug/
+
+# Large / downloaded
+plugins/
+backups/
+
+# Personal / project-specific
+projects/
+plans/
+ide/
+statsig/
+tasks/
+telemetry/
+todos/
+usage-data/
